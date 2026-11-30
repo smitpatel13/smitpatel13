@@ -4,6 +4,8 @@
 
 I'm a computer science master's student at Arizona State University. At ASU's Knowledge Enterprise, I build internal tools and automate data workflows with Python, TypeScript, SQL, and REST APIs.
 
+[**Personal site & field notes**](https://smitpatel13.github.io/) · Writing on graph learning, content analytics, and building internal tools.
+
 ## Engineering
 
 - At EQ Bank, I built Python backend services and integrations on Azure and worked on automated tests, logging, and production debugging.
